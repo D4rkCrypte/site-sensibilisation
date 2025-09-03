@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroShop - Appareils Électroniques de Qualité</title>
+    <meta name="description" content="Découvrez notre gamme complète d'appareils électroniques modernes : smartphones, ordinateurs, TV, audio et accessoires. Qualité garantie et service client exceptionnel.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>ElectroShop</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Accueil</a></li>
+                    <li><a href="#products" class="nav-link">Produits</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">À propos</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1>Nouveaux iPhone 15 Pro</h1>
+                    <p>Découvrez la dernière innovation d'Apple avec des performances exceptionnelles</p>
+                    <button class="cta-btn">En savoir plus</button>
+                </div>
+                <div class="slide-image">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Ordinateurs Gaming</h1>
+                    <p>Performances ultimes pour les gamers les plus exigeants</p>
+                    <button class="cta-btn">Découvrir</button>
+                </div>
+                <div class="slide-image">
+                    <i class="fas fa-desktop"></i>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>TV 4K Ultra HD</h1>
+                    <p>Vivez une expérience cinéma exceptionnelle chez vous</p>
+                    <button class="cta-btn">Voir les modèles</button>
+                </div>
+                <div class="slide-image">
+                    <i class="fas fa-tv"></i>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Nos Catégories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Smartphones</h3>
+                    <p>iPhone, Samsung, Huawei et plus</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Ordinateurs</h3>
+                    <p>PC portables et de bureau</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-tv"></i>
+                    <h3>Télévisions</h3>
+                    <p>Smart TV 4K et OLED</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-headphones"></i>
+                    <h3>Audio</h3>
+                    <p>Casques, enceintes, écouteurs</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Gaming</h3>
+                    <p>Consoles et accessoires</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-plug"></i>
+                    <h3>Accessoires</h3>
+                    <p>Câbles, chargeurs, coques</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="advantages">
+        <div class="container">
+            <h2>Pourquoi nous choisir ?</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Garantie Étendue</h3>
+                    <p>Tous nos produits sont garantis jusqu'à 3 ans</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Livraison Rapide</h3>
+                    <p>Livraison sous 24-48h partout en France</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Service Client</h3>
+                    <p>Support technique 7j/7 par nos experts</p>
+                </div>
+                <div class="advantage-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Installation</h3>
+                    <p>Service d'installation et configuration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Nos Produits Phares</h2>
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="smartphones">Smartphones</button>
+                <button class="filter-btn" data-filter="ordinateurs">Ordinateurs</button>
+                <button class="filter-btn" data-filter="tv">Télévisions</button>
+                <button class="filter-btn" data-filter="audio">Audio</button>
+            </div>
+            <div class="products-grid">
+                <div class="product-card" data-category="smartphones">
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro Max</h3>
+                        <p class="product-price">1 229€</p>
+                        <p class="product-description">Le smartphone le plus avancé d'Apple avec puce A17 Pro</p>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="ordinateurs">
+                    <div class="product-image">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>MacBook Pro 16"</h3>
+                        <p class="product-price">2 499€</p>
+                        <p class="product-description">Performances exceptionnelles pour les professionnels</p>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="tv">
+                    <div class="product-image">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Samsung QLED 65"</h3>
+                        <p class="product-price">1 599€</p>
+                        <p class="product-description">TV 4K avec technologie Quantum Dot</p>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="audio">
+                    <div class="product-image">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sony WH-1000XM5</h3>
+                        <p class="product-price">399€</p>
+                        <p class="product-description">Casque sans fil avec réduction de bruit active</p>
+                        <button class="product-btn">En savoir plus</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Nos Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Installation</h3>
+                    <p>Nos techniciens installent et configurent vos appareils à domicile</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Réparation</h3>
+                    <p>Service de réparation rapide et professionnel pour tous vos appareils</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Garantie Étendue</h3>
+                    <p>Prolongez la garantie de vos appareils jusqu'à 5 ans</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Assistance Technique</h3>
+                    <p>Support technique 7j/7 par téléphone et en ligne</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>À Propos d'ElectroShop</h2>
+                    <p>Depuis plus de 15 ans, ElectroShop est votre partenaire de confiance pour tous vos besoins en appareils électroniques. Notre mission est de vous offrir les dernières innovations technologiques au meilleur prix, accompagnées d'un service client exceptionnel.</p>
+                    <p>Notre équipe d'experts passionnés vous conseille et vous accompagne dans le choix de vos équipements, que vous soyez particulier ou professionnel.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Années d'expérience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10k+</h3>
+                            <p>Clients satisfaits</p>
+                        </div>
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Produits disponibles</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-store"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Ce que disent nos clients</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Service exceptionnel ! L'équipe m'a parfaitement conseillé pour mon nouvel ordinateur portable."</p>
+                    <div class="testimonial-author">
+                        <strong>Marie Dubois</strong>
+                        <span>Cliente depuis 2020</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Livraison ultra rapide et produits de qualité. Je recommande vivement ElectroShop !"</p>
+                    <div class="testimonial-author">
+                        <strong>Pierre Martin</strong>
+                        <span>Client depuis 2019</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"SAV au top ! Mon smartphone a été réparé en moins de 48h. Parfait !"</p>
+                    <div class="testimonial-author">
+                        <strong>Sophie Leroy</strong>
+                        <span>Cliente depuis 2021</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>123 Avenue de la Technologie<br>75001 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>01 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@electroshop.fr</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horaires</h3>
+                            <p>Lun-Sam: 9h-19h<br>Dimanche: 10h-18h</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Sujet" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-bolt"></i>
+                        <span>ElectroShop</span>
+                    </div>
+                    <p>Votre partenaire technologique de confiance depuis 2008</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Produits</h3>
+                    <ul>
+                        <li><a href="#">Smartphones</a></li>
+                        <li><a href="#">Ordinateurs</a></li>
+                        <li><a href="#">Télévisions</a></li>
+                        <li><a href="#">Audio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">Installation</a></li>
+                        <li><a href="#">Réparation</a></li>
+                        <li><a href="#">Garantie</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#">À propos</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ElectroShop. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
